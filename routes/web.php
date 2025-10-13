@@ -244,3 +244,6 @@ Route::post('/admin/password-setting/store', [PasswordSetting::class, 'passwordS
 //Profile.......
 Route::get('/admin/profile', [ProfileController::class, 'profile']);
 Route::post('/admin/profile/store', [ProfileController::class, 'profileStore']);
+
+// Role Route
+Route::get('/admin/user/list', [ProfileController::class, 'userList']);
