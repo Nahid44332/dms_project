@@ -90,7 +90,7 @@
             margin-left: 5px;
             color: #555;
             transition: 0.3s;
-        }
+        } 
 
         #roles-list li .role-action .action-circle:hover {
             background: #2F4050;
@@ -161,6 +161,7 @@
                             </li>
                             <li class="active"><a href="{{ url('/admin/role') }}"><i class="fa fa-key mr-2"></i> Roles &
                                     Permissions</a></li>
+                            <li><a href="{{url('/admin/user/create')}}"><i class="fa fa-user mr-2"></i> Create Users</a></li>
                             <li><a href="{{ url('/admin/invoice-setting') }}"><i class="fa fa-pencil-square-o mr-2"></i>
                                     Invoice Settings</a></li>
                             <li><a href="{{ url('/admin/sellary-setting') }}"><i class="fa fa-money mr-2"></i> Salary

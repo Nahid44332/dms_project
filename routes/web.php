@@ -246,4 +246,5 @@ Route::get('/admin/profile', [ProfileController::class, 'profile']);
 Route::post('/admin/profile/store', [ProfileController::class, 'profileStore']);
 
 // Role Route
-Route::get('/admin/user/list', [ProfileController::class, 'userList']);
+Route::get('/admin/user/create', [RoleController::class, 'userCreate']);
+Route::post('/admin/user/store', [RoleController::class, 'userStore']);

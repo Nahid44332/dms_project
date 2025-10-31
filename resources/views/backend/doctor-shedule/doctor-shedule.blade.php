@@ -61,8 +61,7 @@
                                                 </a>
                                                 <a href="{{ url('/admin/doctorshedule-delete/'.$schedule->id) }}"
                                                     class="btn btn-danger btn-sm mb-1"
-                                                    onclick="return confirm('Are you sure you want to delete this schedule?')"
-                                                    title="Delete">
+                                                    onclick="return confirm('Are you sure you want to delete this schedule?')" title="Delete">
                                                     <i class="fa fa-trash"></i>
                                                 </a>
                                             </td>
